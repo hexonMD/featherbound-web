@@ -1,5 +1,9 @@
+import { APP_STORE_URL } from "@/lib/app-store";
 import type { Metadata } from "next";
 import "./globals.css";
+import "./guide.css";
+import "./phones.css";
+import { ArrowUpRight } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "FeatherBound — the illustrated bird-identification game",
@@ -30,7 +34,8 @@ const appLd = {
   "@type": "MobileApplication",
   name: "FeatherBound",
   applicationCategory: "GameApplication",
-  operatingSystem: "iOS",
+  operatingSystem: "iOS, iPadOS",
+  downloadUrl: APP_STORE_URL,
   description:
     "A bird identification game: identify birds on-device and collect their illustrated field-guide plates.",
   offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
@@ -45,14 +50,15 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <header>
           <nav className="nav">
             <a className="brand" href="/">
-              <img src="/robin.png" alt="FeatherBound" />
+              <img src="/hero-icon.png" alt="" />
               FeatherBound
             </a>
             <div className="navlinks">
-              <a href="/#features">The app</a>
-              <a href="/#prints">Prints</a>
+              <a href="/#features">How it works</a>
+              <a href="/#prints">Bird prints</a>
               <a href="/#artists">For artists</a>
             </div>
+            <a className="download-link" href={APP_STORE_URL}>Get the app <ArrowUpRight size={17} /></a>
           </nav>
         </header>
         {children}
@@ -64,8 +70,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <br />Brentwood Bay, BC
             </div>
             <div>
-              <a href="/#features">The app</a>
-              <br /><a href="/#prints">Prints</a>
+              <a href="/#features">How it works</a>
+              <br /><a href="/#prints">Bird prints</a>
               <br /><a href="/#artists">For artists</a>
             </div>
             <div>

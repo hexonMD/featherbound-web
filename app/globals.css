@@ -15,7 +15,7 @@
 html, body {
   background: var(--bg);
   color: var(--ink);
-  font-family: 'Iowan Old Style', 'Palatino Linotype', Georgia, 'Times New Roman', serif;
+  font-family: var(--sans);
   -webkit-font-smoothing: antialiased;
 }
 

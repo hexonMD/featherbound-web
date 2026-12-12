@@ -24,7 +24,7 @@ export default async function PrintPage({ params }: { params: Promise<{ slug: st
 
   if (!art) {
     return (
-      <main className="wrap">
+      <main className="wrap marketplace">
         <div style={{ padding: "18px 0" }}>
           <a href="/store" style={{ color: "var(--ink-2)", fontSize: 14 }}>← All birds</a>
         </div>
@@ -39,7 +39,7 @@ export default async function PrintPage({ params }: { params: Promise<{ slug: st
   }
 
   return (
-    <main className="wrap">
+    <main className="wrap marketplace">
       <div style={{ padding: "18px 0" }}>
         <a href="/store" style={{ color: "var(--ink-2)", fontSize: 14 }}>← All birds</a>
       </div>
